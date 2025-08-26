@@ -1,0 +1,30 @@
+.translation {
+  @apply text-gray-700 text-xs;
+}
+
+.positionName {
+  @apply text-lg text-base text-gray-900;
+}
+
+.sideName {
+  @apply font-black text-gray-900;
+}
+
+.pageA4 {
+  @apply flex flex-row;
+  width: 794px; /* Width of A4 paper in pixels at 96 DPI */
+  height: 1123px; /* Height of A4 paper in pixels at 96 DPI */
+  margin: auto; /* Center the page horizontally */
+  padding: 20px; /* Padding inside the page */
+  background-color: #fff; /* A4 paper is typically white */
+  overflow: hidden; /* Ensures the content does not overflow the boundaries of the page */
+  box-sizing: border-box; /* Includes padding in the total width and height */
+}
+
+.pageOutterWrapper {
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Optional: adds a subtle shadow around the page to make it stand out */
+}
+
+.headRowCell {
+  @apply pb-4;
+}

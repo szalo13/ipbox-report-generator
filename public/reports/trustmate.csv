@@ -1,0 +1,12 @@
+company,date,currency,hourlyRate,invoiceUsd,invoicePln,softwareDevelopment,meetingsPln,designPln,outsourcingPln,exchangeValue,softwareDevelopmentHours,meetingsHours,softwareDevelopmentUsd,meetingsUsd,designUsd,outsourcingUsd,name
+TrustMate / KRO,01.2019,pln,"55,625",,"9438,48",8465,880,"93,48",,1,"152,1797753","15,82022472",8465,880,,,"Moduł mediacji, Moduł czatu mediacji"
+TrustMate / KRO,02.2019,pln,"55,625",,8455,8410,935,,,1,"151,1910112","16,80898876",8410,935,,,"Moduł czatu mediacji, moduł analityki, Ustawienia użytkownika"
+TrustMate / KRO,03.2019,pln,"55,625",,9345,8410,935,,,1,"151,1910112","16,80898876",8410,935,,,"Moduł panelu głównego, Rozszeżone ustawienia użytkownika, Nowa logika mediacji"
+TrustMate / KRO,04.2019,pln,"63,75",,10710,9610,1100,,,1,"150,745098","17,25490196",9610,1100,,,Zaawansowany formularz dodawania opinii firmy oraz produktowej
+TrustMate / KRO,05.2019,pln,"63,75",,9690,8755,935,,,1,"137,3333333","14,66666667",8755,935,,,"Stworzenie analityki klienta, Stworzenie zaawansowanego formularza opinii produktowej"
+TrustMate / KRO,06.2019,pln,"63,75",,9180,8245,935,,,1,"129,3333333","14,66666667",8245,935,,,"Stworzenie analityki klienta, Rozwinięcie formularzy dodawania opinii"
+TrustMate / KRO,07.2019,pln,"63,75",,11730,10270,1100,,,1,"161,0980392","17,25490196",10270,1100,,,Stworzenie dodatkowych opcji fomularza opini firmy oraz produktu
+TrustMate / KRO,08.2019,pln,"63,75",,9690,8755,935,,,1,"137,3333333","14,66666667",8755,935,,,"Nowa logika strony głównej, Moduł ankietowania, Strona klienta"
+TrustMate / KRO,09.2019,pln,"63,75",,8160,7060,1100,,,1,"110,745098","17,25490196",7060,1100,,,"Stworzenie formularza ankiet, Stworzenie podstawowych komponentow, formularz autoryzacji"
+TrustMate / KRO,10.2019,pln,"63,75",,9945,8845,1100,,,1,"138,745098","17,25490196",8845,1100,,,"Stworzenie formularza ankiet, podstawowych komponentów, formularz autoryzacji, Podstawowy moduł panelu klienta"
+TrustMate / KRO,11.2019,pln,"63,75",,8670,7460,1210,,,1,"117,0196078","18,98039216",7460,1210,,,"Stworzenie modułu wyników ankiet, Zaawansowanego formularza ankiet"
